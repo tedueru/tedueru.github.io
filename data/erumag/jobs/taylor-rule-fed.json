@@ -1,0 +1,28 @@
+{
+ "issue": 6,
+ "issue_title": "The Architecture of Sovereignty",
+ "issue_subtitle": "Issue 6 - Latest",
+ "issue_year": "2026",
+ "issue_date": "2026-12-06",
+ "issue_cover": "covers/erumag-6-cover.jpg",
+ "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+ "slug": "taylor-rule-fed",
+ "filename": "article-taylor-rule-fed.html",
+ "title": "Is This Time Different? The Taylor Rule and the Fed's Two Great Deviations",
+ "kind": "article",
+ "pages": [
+  26,
+  28
+ ],
+ "wordcount": 1642,
+ "textfile": "data/erumag/taylor-rule-fed.txt",
+ "figures": [
+  {
+   "file": "assets/erumag/taylor-rule-fed-f1.png",
+   "caption": "ERUMAG 25",
+   "w": 548,
+   "h": 118,
+   "page": 26
+  }
+ ]
+}

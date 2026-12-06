@@ -1,0 +1,42 @@
+{
+ "issue": 6,
+ "issue_title": "The Architecture of Sovereignty",
+ "issue_subtitle": "Issue 6 - Latest",
+ "issue_year": "2026",
+ "issue_date": "2026-12-06",
+ "issue_cover": "covers/erumag-6-cover.jpg",
+ "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+ "slug": "republican-railways",
+ "filename": "article-republican-railways.html",
+ "title": "Choo Choo, a Republic Is on Its Way!",
+ "kind": "article",
+ "pages": [
+  11,
+  14
+ ],
+ "wordcount": 1220,
+ "textfile": "data/erumag/republican-railways.txt",
+ "figures": [
+  {
+   "file": "assets/erumag/republican-railways-f1.jpeg",
+   "caption": "Figure 1. Ottoman railway network prior to the Republic (Drakoulis & Dimitriadis, 2020).",
+   "w": 737,
+   "h": 428,
+   "page": 11
+  },
+  {
+   "file": "assets/erumag/republican-railways-f2.jpeg",
+   "caption": "Figure 2. Early Republican railway expansion, 1923–1938 (Cumhuriyet Dönemi Demiryolları, 2023).",
+   "w": 540,
+   "h": 312,
+   "page": 12
+  },
+  {
+   "file": "assets/erumag/republican-railways-f3.jpeg",
+   "caption": "Figure 3. Modern TCDD & high-speed train network (Uysal, 2015).",
+   "w": 773,
+   "h": 365,
+   "page": 13
+  }
+ ]
+}

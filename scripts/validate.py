@@ -70,7 +70,7 @@ for slug in slugs:
         problems.append(f"{fn}:\n    " + "\n    ".join(p))
 
 # issue pages
-for n in range(1, 6):
+for n in range(1, 7):
     fn = f"erumag-{n}.html"
     if not os.path.exists(fn):
         problems.append(f"{fn}: MISSING"); continue
@@ -79,7 +79,7 @@ for n in range(1, 6):
         if not os.path.exists(href):
             problems.append(f"{fn}: broken card link {href}")
 
-print(f"Checked {len(slugs)} article pages + 5 issue pages")
+print(f"Checked {len(slugs)} article pages + 6 issue pages")
 print(f"Total figures referenced: {sum(s[2] for s in stats)}")
 sizes = [s[1] for s in stats]
 print(f"HTML size: min {min(sizes)} / max {max(sizes)} bytes")

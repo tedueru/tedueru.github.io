@@ -1,0 +1,84 @@
+{
+ "issue": 6,
+ "issue_title": "The Architecture of Sovereignty",
+ "issue_subtitle": "Issue 6 - Latest",
+ "issue_year": "2026",
+ "issue_date": "2026-12-06",
+ "issue_cover": "covers/erumag-6-cover.jpg",
+ "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+ "slug": "microfoundations-nobel-2026",
+ "filename": "article-microfoundations-nobel-2026.html",
+ "title": "Microfoundations of Macroeconomic Stabilisation: Understanding the 2026 Economic Sciences Laureates",
+ "kind": "article",
+ "pages": [
+  20,
+  25
+ ],
+ "wordcount": 2703,
+ "textfile": "data/erumag/microfoundations-nobel-2026.txt",
+ "figures": [
+  {
+   "file": "assets/erumag/microfoundations-nobel-2026-f1.png",
+   "caption": "Robert E. Hall & Michael Woodford (Johan Jarnestad / RSAS)",
+   "w": 475,
+   "h": 360,
+   "page": 20
+  },
+  {
+   "file": "assets/erumag/microfoundations-nobel-2026-f2.png",
+   "caption": "The traditional Phillips Curve tradeoff.",
+   "w": 449,
+   "h": 300,
+   "page": 21
+  },
+  {
+   "file": "assets/erumag/microfoundations-nobel-2026-f3.png",
+   "caption": "From mechanical black-box dials to open mechanisms (Johan",
+   "w": 494,
+   "h": 299,
+   "page": 21
+  },
+  {
+   "file": "assets/erumag/microfoundations-nobel-2026-f4.png",
+   "caption": "Forward-looking consumption decisions under uncertainty (Johan",
+   "w": 463,
+   "h": 272,
+   "page": 22
+  },
+  {
+   "file": "assets/erumag/microfoundations-nobel-2026-f5.png",
+   "caption": "Euler optimality condition for household consumption.",
+   "w": 560,
+   "h": 146,
+   "page": 22
+  },
+  {
+   "file": "assets/erumag/microfoundations-nobel-2026-f6.png",
+   "caption": "Here, Woodford revived Knut Wicksell’s concept of the natural rate of interest (rₜⁿ), the equilibrium rate that would exist if all prices were flexible and policy not stimulated (Wicksell, 1898; Woodf",
+   "w": 519,
+   "h": 100,
+   "page": 23
+  },
+  {
+   "file": "assets/erumag/microfoundations-nobel-2026-f7.png",
+   "caption": "Here, current inflation (πₜ) is governed by expected future inflation (Eₜ πₜ₊₁) and demand pressure (ỹₜ) with the slope (κ) indexing structural price stickiness and market frictions (Calvo, 1983; Woo",
+   "w": 524,
+   "h": 113,
+   "page": 23
+  },
+  {
+   "file": "assets/erumag/microfoundations-nobel-2026-f8.png",
+   "caption": "Balancing aggregate demand and natural output (Johan Jarnestad /",
+   "w": 700,
+   "h": 398,
+   "page": 24
+  },
+  {
+   "file": "assets/erumag/microfoundations-nobel-2026-f9.png",
+   "caption": "To anchor expectations and eliminate uncertainty, the central bank must implement the Taylor rule (ϕ > 1 on inflation); that is, it must raise nominal interest rates by more than a one-to-one ratio in",
+   "w": 596,
+   "h": 116,
+   "page": 24
+  }
+ ]
+}

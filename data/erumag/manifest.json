@@ -48,21 +48,21 @@
       },
       {
         "file": "assets/erumag/sustainability-f5.jpeg",
-        "caption": "",
+        "caption": "Lastly, social sustainability addresses issues of equity, justice, and quality of life. It involves ensuring that economic systems provide fair opportunities for everyone, promote social cohesion, and",
         "w": 929,
         "h": 619,
         "page": 8
       },
       {
         "file": "assets/erumag/sustainability-f6.png",
-        "caption": "",
+        "caption": "Looking at the policies favored by past U.S. presidents reveals a clear pattern: Democratic leaders generally support clean energy, while Republican leaders often advocate for traditional energy sourc",
         "w": 724,
         "h": 194,
         "page": 9
       },
       {
         "file": "assets/erumag/sustainability-f7.png",
-        "caption": "",
+        "caption": "8 ERUMAG",
         "w": 750,
         "h": 500,
         "page": 9
@@ -103,8 +103,15 @@
         "page": 13
       },
       {
+        "file": "assets/erumag/uncovered-interest-parity-f2.png",
+        "caption": "R : Dollar’s interest rate $ R : Euro’s interest rate € E : Expected exchange rate e",
+        "w": 430,
+        "h": 82,
+        "page": 13
+      },
+      {
         "file": "assets/erumag/uncovered-interest-parity-f3.png",
-        "caption": "",
+        "caption": "ERUMAG 12",
         "w": 756,
         "h": 331,
         "page": 13
@@ -132,28 +139,28 @@
     "figures": [
       {
         "file": "assets/erumag/acemoglu-nobel-f1.png",
-        "caption": "",
+        "caption": "After he had PhD in Economics, Acemoğlu was given courses in LSE between 1992 and 1993 then by the proposal of one of his former professors, he decided to continue his academic life at MIT. Acemoğlu b",
         "w": 756,
         "h": 504,
         "page": 14
       },
       {
         "file": "assets/erumag/acemoglu-nobel-f2.png",
-        "caption": "",
+        "caption": "Book cover of Why Nations Fail The Economist. (2024, October 14). An economics Nobel for work on why nations succeed and fail. https://www.economist.com/finance-and- economics/2024/10/14/an-economics-",
         "w": 515,
         "h": 768,
         "page": 16
       },
       {
         "file": "assets/erumag/acemoglu-nobel-f3.jpeg",
-        "caption": "",
+        "caption": "ERUMAG 16",
         "w": 720,
         "h": 464,
         "page": 17
       },
       {
         "file": "assets/erumag/acemoglu-nobel-f4.jpeg",
-        "caption": "",
+        "caption": "Decline in inequality and increase in prosperity and economic growth. Criticism: Yuen Yuen Ang of Johns Hopkins is one of the most challenging scholars of Acemoğlu's theory. As a criticism, she argues",
         "w": 305,
         "h": 348,
         "page": 17
@@ -167,14 +174,14 @@
       },
       {
         "file": "assets/erumag/acemoglu-nobel-f6.png",
-        "caption": "",
+        "caption": "Another important factor is the phenomenon of “math anxiety,” which affects women more than men and discourages them from studying economics. According to Dynan and Rouse's (1997) study, based on surv",
         "w": 615,
         "h": 410,
         "page": 18
       },
       {
         "file": "assets/erumag/acemoglu-nobel-f7.png",
-        "caption": "",
+        "caption": "ERUMAG 17",
         "w": 768,
         "h": 512,
         "page": 18
@@ -188,7 +195,7 @@
       },
       {
         "file": "assets/erumag/acemoglu-nobel-f9.png",
-        "caption": "",
+        "caption": "ERUMAG 18",
         "w": 345,
         "h": 123,
         "page": 19
@@ -202,7 +209,7 @@
       },
       {
         "file": "assets/erumag/acemoglu-nobel-f11.png",
-        "caption": "",
+        "caption": "Esther Duflo receiving her Nobel  Prize in economic sciences for her experimental approach to alleviating poverty in 2019.",
         "w": 1440,
         "h": 812,
         "page": 20
@@ -237,7 +244,7 @@
       },
       {
         "file": "assets/erumag/behavioral-econ-destan-f2.png",
-        "caption": "",
+        "caption": "Destan, an economics academician at TED University, was the guest of the first episode of FieldTalks, a RadioTEDU podcast that has been prepared with the TEDU Economic Research Union. Podcast hosts, E",
         "w": 960,
         "h": 540,
         "page": 21
@@ -254,6 +261,13 @@
         "caption": "Poster of the Conference by Cavit Görkem Destan",
         "w": 756,
         "h": 945,
+        "page": 23
+      },
+      {
+        "file": "assets/erumag/behavioral-econ-destan-f5.png",
+        "caption": "ERUMAG 22",
+        "w": 162,
+        "h": 162,
         "page": 23
       }
     ]
@@ -286,14 +300,14 @@
       },
       {
         "file": "assets/erumag/climate-sultan-tepe-f2.png",
-        "caption": "",
+        "caption": "Ms. Tepe defined climate change as a change in the environment, atmosphere, weather events and where we live. However, she stated that the climate change we are currently experiencing has not happened",
         "w": 960,
         "h": 540,
         "page": 24
       },
       {
         "file": "assets/erumag/climate-sultan-tepe-f3.jpeg",
-        "caption": "",
+        "caption": "ERUMAG 24",
         "w": 1152,
         "h": 768,
         "page": 25
@@ -306,8 +320,15 @@
         "page": 26
       },
       {
+        "file": "assets/erumag/climate-sultan-tepe-f5.png",
+        "caption": "ERUMAG 25",
+        "w": 162,
+        "h": 162,
+        "page": 26
+      },
+      {
         "file": "assets/erumag/climate-sultan-tepe-f6.jpeg",
-        "caption": "",
+        "caption": "Make sure that you’re subscribed to TED University Economics Research Union’s YouTube Channel to be notified with new episodes!",
         "w": 960,
         "h": 641,
         "page": 26
@@ -349,7 +370,7 @@
       },
       {
         "file": "assets/erumag/three-kids-f3.png",
-        "caption": "",
+        "caption": "ERUMAG 7",
         "w": 615,
         "h": 410,
         "page": 8
@@ -447,28 +468,28 @@
     "figures": [
       {
         "file": "assets/erumag/economic-boycotting-f1.png",
-        "caption": "",
+        "caption": "ERUMAG 17",
         "w": 566,
         "h": 378,
         "page": 18
       },
       {
         "file": "assets/erumag/economic-boycotting-f2.png",
-        "caption": "",
+        "caption": "ERUMAG 17",
         "w": 433,
         "h": 272,
         "page": 18
       },
       {
         "file": "assets/erumag/economic-boycotting-f3.jpeg",
-        "caption": "",
+        "caption": "ERUMAG 18",
         "w": 640,
         "h": 430,
         "page": 19
       },
       {
         "file": "assets/erumag/economic-boycotting-f4.png",
-        "caption": "",
+        "caption": "Following the Israel-Palestinian war, there was a significant decline in consumer demand for Starbucks in late 2023 and early 2024. While they did not mention that the reason for this decline was due ",
         "w": 740,
         "h": 345,
         "page": 20
@@ -517,7 +538,7 @@
       },
       {
         "file": "assets/erumag/will-ai-take-my-job-f3.png",
-        "caption": "",
+        "caption": "Source: UNCTAD calculations, based on Cazzaniga et al., 2024 and Gymrek et al., 2024. (Technology and Innovation Report 2025, UNCTAD)",
         "w": 842,
         "h": 387,
         "page": 23
@@ -552,7 +573,7 @@
       },
       {
         "file": "assets/erumag/bist-f2.jpeg",
-        "caption": "",
+        "caption": "Risk and Return in the Stock Market Investing in the stock market always involves some level of risk. Stock prices fluctuate based on supply and demand in the market. While there may be short-term ups",
         "w": 1344,
         "h": 896,
         "page": 26
@@ -629,7 +650,7 @@
       },
       {
         "file": "assets/erumag/populism-sahinkaya-f2.png",
-        "caption": "",
+        "caption": "In the third episode of the FieldTalks podcast series on RadioTEDU, Ezgi Eylem Erdoğan and Arda Akgül had a deep conversation with academician and author Dr. Serdar Şahinkaya about the Republic's earl",
         "w": 960,
         "h": 540,
         "page": 29
@@ -657,7 +678,7 @@
       },
       {
         "file": "assets/erumag/populism-sahinkaya-f6.png",
-        "caption": "",
+        "caption": "Make sure that you’re subscribed to TED University Economics Research Union’s YouTube Channel to be notified with new episodes! youtube.com/@TEDUERU",
         "w": 1024,
         "h": 768,
         "page": 32
@@ -761,7 +782,7 @@
     "figures": [
       {
         "file": "assets/erumag/winter-is-coming-f1.png",
-        "caption": "",
+        "caption": "ERUMAG 7",
         "w": 700,
         "h": 382,
         "page": 7
@@ -775,7 +796,7 @@
       },
       {
         "file": "assets/erumag/winter-is-coming-f3.jpeg",
-        "caption": "",
+        "caption": "ERUMAG 8",
         "w": 368,
         "h": 368,
         "page": 8
@@ -796,7 +817,7 @@
       },
       {
         "file": "assets/erumag/winter-is-coming-f6.jpeg",
-        "caption": "",
+        "caption": "Under this theme of revolution with superior intelligence technologies, we see a fear created by both psychological and economic systems. The ongoing attention on catastrophic AI scenarios has led to ",
         "w": 432,
         "h": 520,
         "page": 9
@@ -866,7 +887,7 @@
     "figures": [
       {
         "file": "assets/erumag/ai-money-machine-f1.png",
-        "caption": "",
+        "caption": "With a market valuation of 4.5 trillion USD, NVIDIA is at the center of the model with its feature of being the primary hardware provider and core of the AI hardware ecosystem (Microsoft, 2023). Its G",
         "w": 327,
         "h": 416,
         "page": 13
@@ -943,7 +964,7 @@
     "figures": [
       {
         "file": "assets/erumag/basci-f1.png",
-        "caption": "",
+        "caption": "These factors would bring uncertainty but also clarify the constraints and trade-offs that policymakers, businesses, and households face. Within this context; Prof. Dr. Erdem Başçı, faculty member in ",
         "w": 658,
         "h": 494,
         "page": 20
@@ -957,14 +978,14 @@
       },
       {
         "file": "assets/erumag/basci-f3.png",
-        "caption": "",
+        "caption": "5) For emerging economies, is artificial intelligence an opportunity, or is it a new risk that increases dependence on advanced economies?",
         "w": 1200,
         "h": 900,
         "page": 22
       },
       {
         "file": "assets/erumag/basci-f4.png",
-        "caption": "",
+        "caption": "As TED University Economics Research Union, we thank Prof. Dr. Başçı for this special interview and his",
         "w": 658,
         "h": 494,
         "page": 23
@@ -999,14 +1020,14 @@
       },
       {
         "file": "assets/erumag/money-inflation-f2.png",
-        "caption": "",
+        "caption": "ERUMAG 26",
         "w": 717,
         "h": 717,
         "page": 26
       },
       {
         "file": "assets/erumag/money-inflation-f3.png",
-        "caption": "",
+        "caption": "M: Quantity of Money V: Velocity (Circulation of money through economy) P: Price Level Y: Economic Growth",
         "w": 508,
         "h": 75,
         "page": 27
@@ -1075,6 +1096,20 @@
         "page": 33
       },
       {
+        "file": "assets/erumag/creative-destruction-f4.png",
+        "caption": "Every new invention increases the efficiency of the production tools used in the economy. Production costs decrease, and output increases. In the model, this situation is represented by the cost param",
+        "w": 663,
+        "h": 476,
+        "page": 34
+      },
+      {
+        "file": "assets/erumag/creative-destruction-f5.png",
+        "caption": "Aghion and Howitt also discuss the effect of the magnitude of innovations on growth. If innovations are small, growth is slow. However, if innovations are very large, people become more cautious in th",
+        "w": 611,
+        "h": 445,
+        "page": 35
+      },
+      {
         "file": "assets/erumag/creative-destruction-f6.jpeg",
         "caption": "University",
         "w": 558,
@@ -1083,7 +1118,7 @@
       },
       {
         "file": "assets/erumag/creative-destruction-f7.png",
-        "caption": "",
+        "caption": "Reference: Mokyr, Joel. 1990. The Lever of Riches: Technological Creativity and Economic Progress. New York: Oxford University Press.",
         "w": 922,
         "h": 615,
         "page": 36
@@ -1111,14 +1146,14 @@
     "figures": [
       {
         "file": "assets/erumag/tfp-exports-f1.png",
-        "caption": "The Effect of Total Factor Productivity on Exports: The Learning-by-Exporting Hypothesis",
+        "caption": "1. The Effect of Total Factor Productivity on Exports: The Learning-by-Exporting Hypothesis",
         "w": 768,
         "h": 512,
         "page": 37
       },
       {
         "file": "assets/erumag/tfp-exports-f2.png",
-        "caption": "",
+        "caption": "Sustainable economic growth relies on increasing capital and boosting productivity, especially Total Factor Productivity (TFP). Modern growth theory says that differences in income between countries a",
         "w": 180,
         "h": 180,
         "page": 37
@@ -1153,7 +1188,7 @@
       },
       {
         "file": "assets/erumag/ai-productivity-f2.png",
-        "caption": "",
+        "caption": "(From: Yang, 2022. We can see that despite the US having the most AI technology, the average labor productivity rate has dropped.)",
         "w": 398,
         "h": 252,
         "page": 41
@@ -1195,7 +1230,7 @@
       },
       {
         "file": "assets/erumag/ottoman-debt-f2.png",
-        "caption": "",
+        "caption": "ERUMAG 44",
         "w": 512,
         "h": 512,
         "page": 44
@@ -1230,7 +1265,7 @@
     "figures": [
       {
         "file": "assets/erumag/yalcintas-f1.png",
-        "caption": "",
+        "caption": "Prof. Dr. Yalçıntaş is an economist who completed his doctorate in economics, focusing on complexity economics. Since 2013, he has been researching the social media economy, including the profitabilit",
         "w": 960,
         "h": 540,
         "page": 46
@@ -1272,7 +1307,7 @@
     "figures": [
       {
         "file": "assets/erumag/consumerism-f1.jpeg",
-        "caption": "",
+        "caption": "This should already make us uneasy because consumerism does not survive by accident. It survives because modern economies are built around it. This is not about people suddenly becoming greedy or irra",
         "w": 537,
         "h": 804,
         "page": 7
@@ -1321,7 +1356,7 @@
     "figures": [
       {
         "file": "assets/erumag/chocolate-f1.png",
-        "caption": "",
+        "caption": "ERUMAG 11",
         "w": 512,
         "h": 332,
         "page": 11
@@ -1342,7 +1377,7 @@
       },
       {
         "file": "assets/erumag/chocolate-f4.png",
-        "caption": "",
+        "caption": "To put it briefly, the consumption patterns we engage in are the driving force behind a complex global system currently motivated by the loss of natural resources in the developing world. This is some",
         "w": 1134,
         "h": 639,
         "page": 13
@@ -1377,7 +1412,7 @@
       },
       {
         "file": "assets/erumag/bceao-f2.png",
-        "caption": "",
+        "caption": "(Data Source: BCEAO*) *Burkina Faso’s inflation data is missing for the years of 2022 and 2023. Therefore, we use the same value of 2021 for these years.",
         "w": 800,
         "h": 480,
         "page": 16
@@ -1419,21 +1454,21 @@
       },
       {
         "file": "assets/erumag/dincer-f2.png",
-        "caption": "",
+        "caption": "ERUMAG 19",
         "w": 180,
         "h": 180,
         "page": 19
       },
       {
         "file": "assets/erumag/dincer-f3.png",
-        "caption": "Could you provide information about the TED Sustainable Trade Research Center (TEDU sTAM)?",
+        "caption": "8) Could you provide information about the TED Sustainable Trade Research Center (TEDU sTAM)?",
         "w": 400,
         "h": 400,
         "page": 21
       },
       {
         "file": "assets/erumag/dincer-f4.png",
-        "caption": "",
+        "caption": "ERUMAG 22",
         "w": 768,
         "h": 513,
         "page": 22
@@ -1468,7 +1503,7 @@
     "figures": [
       {
         "file": "assets/erumag/corruption-f1.png",
-        "caption": "",
+        "caption": "ERUMAG 26",
         "w": 656,
         "h": 490,
         "page": 26
@@ -1482,7 +1517,7 @@
       },
       {
         "file": "assets/erumag/corruption-f3.png",
-        "caption": "",
+        "caption": "In conclusion, corruption can have a two-way effect on economic growth. A variety of research has been done, approaching the matter through different lenses such as development, quality of institution",
         "w": 882,
         "h": 419,
         "page": 28
@@ -1524,7 +1559,7 @@
       },
       {
         "file": "assets/erumag/everything-is-a-lie-f3.png",
-        "caption": "",
+        "caption": "We have built a civilization that defines progress by accumulation, success by possession, and identity by consumption. But what have we truly gained?",
         "w": 540,
         "h": 403,
         "page": 31
@@ -1538,7 +1573,7 @@
       },
       {
         "file": "assets/erumag/everything-is-a-lie-f5.png",
-        "caption": "",
+        "caption": "According to empirical research conducted by MacDonald and Dildar (2020), there was an increase in cosmetic spending among consumers aged 18 to 40 during the 2008 Great Recession, independent of their",
         "w": 775,
         "h": 517,
         "page": 31
@@ -1573,7 +1608,7 @@
     "figures": [
       {
         "file": "assets/erumag/gender-spending-f1.jpeg",
-        "caption": "",
+        "caption": "Women's and men's spending habits can be explained by socio-economic roles rather than biological determinism. Men view spending as a means of “gaining power and status” or “satisfying needs,” while w",
         "w": 831,
         "h": 713,
         "page": 34
@@ -1678,7 +1713,7 @@
       },
       {
         "file": "assets/erumag/game-theory-bilgin-f3.jpeg",
-        "caption": "",
+        "caption": "Dr. Günnur Ege Bilgin, Neşe the Dog, Arda Akgül and Ezgi Eylem Erdoğan after the recording of",
         "w": 820,
         "h": 615,
         "page": 40
@@ -1695,7 +1730,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -1723,7 +1758,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -1751,7 +1786,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -1771,7 +1806,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -1789,7 +1824,7 @@
     "figures": [
       {
         "file": "assets/erumag/steam-engine-f1.png",
-        "caption": "",
+        "caption": "ERUMAG 14",
         "w": 520,
         "h": 362,
         "page": 14
@@ -1813,7 +1848,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -1848,7 +1883,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -1866,7 +1901,7 @@
     "figures": [
       {
         "file": "assets/erumag/rise-ai-agents-f1.png",
-        "caption": "",
+        "caption": "ERUMAG 24",
         "w": 960,
         "h": 518,
         "page": 24
@@ -1876,7 +1911,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -1894,7 +1929,7 @@
     "figures": [
       {
         "file": "assets/erumag/economists-use-ai-f1.png",
-        "caption": "",
+        "caption": "Figure 1. The AI family of methods nests inside itself. Each inner ring represents a more specific class of tools that emerged later. Adapted from Goodfellow, Bengio & Courville (2016), Fig. 1.4, with",
         "w": 693,
         "h": 457,
         "page": 27
@@ -1904,7 +1939,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -1943,7 +1978,7 @@
       },
       {
         "file": "assets/erumag/eu-common-currency-f4.jpeg",
-        "caption": "",
+        "caption": "Baun, M., & Marek, D. (2010). \"The Czech Republic and the Euro: Public Opinion and the Political Economy of Euro Adoption”, Journal of Contemporary European Studies, 18(2), 179-194.",
         "w": 1133,
         "h": 638,
         "page": 32
@@ -1953,7 +1988,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -1971,7 +2006,7 @@
     "figures": [
       {
         "file": "assets/erumag/commuting-paradox-f1.png",
-        "caption": "",
+        "caption": "ERUMAG 33",
         "w": 753,
         "h": 784,
         "page": 33
@@ -1992,7 +2027,7 @@
       },
       {
         "file": "assets/erumag/commuting-paradox-f4.png",
-        "caption": "",
+        "caption": "Alonso, W. (1964). Location and land use: Toward a general theory of land rent. Harvard University Press.",
         "w": 417,
         "h": 601,
         "page": 35
@@ -2002,7 +2037,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -2037,7 +2072,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -2062,7 +2097,7 @@
       },
       {
         "file": "assets/erumag/cilasun-f2.png",
-        "caption": "",
+        "caption": "ERUMAG 39",
         "w": 294,
         "h": 294,
         "page": 39
@@ -2083,7 +2118,7 @@
       },
       {
         "file": "assets/erumag/cilasun-f5.jpeg",
-        "caption": "",
+        "caption": "As TED University Economics Research Union, we thank Prof. Dr. Seyit Mümin Cilasun for this special interview and his support",
         "w": 1143,
         "h": 857,
         "page": 42
@@ -2093,7 +2128,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -2111,7 +2146,7 @@
     "figures": [
       {
         "file": "assets/erumag/schacht-miracle-f1.png",
-        "caption": "",
+        "caption": "The “New Plan” of 1934 was not an exercise in economic sovereignty, but a desperate reaction to the depletion of gold and foreign exchange reserves. Schacht encouraged trading partners to accept the “",
         "w": 400,
         "h": 272,
         "page": 44
@@ -2128,7 +2163,7 @@
   {
     "issue": 5,
     "issue_title": "AI Agent Economics",
-    "issue_subtitle": "Issue 5 - Latest",
+    "issue_subtitle": "Issue 5",
     "issue_year": "2026",
     "issue_date": "2026-06-15",
     "issue_cover": "covers/erumag-5-cover.jpg",
@@ -2146,7 +2181,7 @@
     "figures": [
       {
         "file": "assets/erumag/gitmez-f1.png",
-        "caption": "",
+        "caption": "Asst. Prof. Gitmez defines himself primarily as a microeconomist working on political economy applications, market design, and the intersection of these fields. His academic path, beginning with engin",
         "w": 768,
         "h": 432,
         "page": 46
@@ -2164,6 +2199,342 @@
         "w": 600,
         "h": 450,
         "page": 50
+      }
+    ]
+  },
+  {
+    "issue": 6,
+    "issue_title": "The Architecture of Sovereignty",
+    "issue_subtitle": "Issue 6 - Latest",
+    "issue_year": "2026",
+    "issue_date": "2026-12-06",
+    "issue_cover": "covers/erumag-6-cover.jpg",
+    "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+    "slug": "two-armies-republic",
+    "filename": "article-two-armies-republic.html",
+    "title": "The Two Armies of the Republic",
+    "kind": "article",
+    "pages": [
+      7,
+      10
+    ],
+    "wordcount": 1538,
+    "textfile": "data/erumag/two-armies-republic.txt",
+    "figures": [
+      {
+        "file": "assets/erumag/two-armies-republic-f1.png",
+        "caption": "Atatürk inspecting Turkish troops during the independence period.",
+        "w": 480,
+        "h": 270,
+        "page": 7
+      },
+      {
+        "file": "assets/erumag/two-armies-republic-f2.png",
+        "caption": "Bayraktar TB2 unmanned combat aerial vehicle.",
+        "w": 432,
+        "h": 243,
+        "page": 8
+      },
+      {
+        "file": "assets/erumag/two-armies-republic-f3.png",
+        "caption": "Mustafa Kemal Atatürk addressing the public",
+        "w": 408,
+        "h": 308,
+        "page": 9
+      }
+    ]
+  },
+  {
+    "issue": 6,
+    "issue_title": "The Architecture of Sovereignty",
+    "issue_subtitle": "Issue 6 - Latest",
+    "issue_year": "2026",
+    "issue_date": "2026-12-06",
+    "issue_cover": "covers/erumag-6-cover.jpg",
+    "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+    "slug": "republican-railways",
+    "filename": "article-republican-railways.html",
+    "title": "Choo Choo, a Republic Is on Its Way!",
+    "kind": "article",
+    "pages": [
+      11,
+      14
+    ],
+    "wordcount": 1220,
+    "textfile": "data/erumag/republican-railways.txt",
+    "figures": [
+      {
+        "file": "assets/erumag/republican-railways-f1.jpeg",
+        "caption": "Figure 1. Ottoman railway network prior to the Republic (Drakoulis & Dimitriadis, 2020).",
+        "w": 737,
+        "h": 428,
+        "page": 11
+      },
+      {
+        "file": "assets/erumag/republican-railways-f2.jpeg",
+        "caption": "Figure 2. Early Republican railway expansion, 1923–1938 (Cumhuriyet Dönemi Demiryolları, 2023).",
+        "w": 540,
+        "h": 312,
+        "page": 12
+      },
+      {
+        "file": "assets/erumag/republican-railways-f3.jpeg",
+        "caption": "Figure 3. Modern TCDD & high-speed train network (Uysal, 2015).",
+        "w": 773,
+        "h": 365,
+        "page": 13
+      }
+    ]
+  },
+  {
+    "issue": 6,
+    "issue_title": "The Architecture of Sovereignty",
+    "issue_subtitle": "Issue 6 - Latest",
+    "issue_year": "2026",
+    "issue_date": "2026-12-06",
+    "issue_cover": "covers/erumag-6-cover.jpg",
+    "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+    "slug": "initial-economic-policies",
+    "filename": "article-initial-economic-policies.html",
+    "title": "Initial Economic Policies of Newly Founded and Reconstituted States",
+    "kind": "article",
+    "pages": [
+      15,
+      19
+    ],
+    "wordcount": 1761,
+    "textfile": "data/erumag/initial-economic-policies.txt",
+    "figures": [
+      {
+        "file": "assets/erumag/initial-economic-policies-f1.png",
+        "caption": "FIGURE 1 State-led industrialization becomes more visible after 1930. Source: DPT / State Institute of Statistics historical GNP series (DPT, 2002).",
+        "w": 942,
+        "h": 281,
+        "page": 15
+      },
+      {
+        "file": "assets/erumag/initial-economic-policies-f2.png",
+        "caption": "FIGURE 2 Rapid institutional integration also entailed labor market adjustment. Source: German Federal Statistical Office, GENESIS 13211-0001 (Destatis, n.d.). Historical dependent-labor-force denomin",
+        "w": 937,
+        "h": 279,
+        "page": 16
+      },
+      {
+        "file": "assets/erumag/initial-economic-policies-f3.png",
+        "caption": "FIGURE 3 Post-socialist successor states experienced very different output collapses. Source: Fischer and Sahay, IMF WP/00/30, Table 1 (Fischer & Sahay, 2000). Bosnia is omitted because the war makes ",
+        "w": 883,
+        "h": 353,
+        "page": 17
+      },
+      {
+        "file": "assets/erumag/initial-economic-policies-f4.png",
+        "caption": "FIGURE 4 Inflation stabilization proceeded at different speeds. Source: World Bank, World Development Report 1996, Table A.3 (World Bank, 1996). Historical annual averages, not year-end",
+        "w": 923,
+        "h": 295,
+        "page": 18
+      },
+      {
+        "file": "assets/erumag/initial-economic-policies-f5.png",
+        "caption": "FIGURE 5 Physical rebuilding needs substantially exceed one year of output. Source: World Bank, 2025 estimates (World Bank, 2025). Annual GDP is a flow; reconstruction need is an estimated stock of co",
+        "w": 890,
+        "h": 259,
+        "page": 19
+      }
+    ]
+  },
+  {
+    "issue": 6,
+    "issue_title": "The Architecture of Sovereignty",
+    "issue_subtitle": "Issue 6 - Latest",
+    "issue_year": "2026",
+    "issue_date": "2026-12-06",
+    "issue_cover": "covers/erumag-6-cover.jpg",
+    "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+    "slug": "microfoundations-nobel-2026",
+    "filename": "article-microfoundations-nobel-2026.html",
+    "title": "Microfoundations of Macroeconomic Stabilisation: Understanding the 2026 Economic Sciences Laureates",
+    "kind": "article",
+    "pages": [
+      20,
+      25
+    ],
+    "wordcount": 2703,
+    "textfile": "data/erumag/microfoundations-nobel-2026.txt",
+    "figures": [
+      {
+        "file": "assets/erumag/microfoundations-nobel-2026-f1.png",
+        "caption": "Robert E. Hall & Michael Woodford (Johan Jarnestad / RSAS)",
+        "w": 475,
+        "h": 360,
+        "page": 20
+      },
+      {
+        "file": "assets/erumag/microfoundations-nobel-2026-f2.png",
+        "caption": "The traditional Phillips Curve tradeoff.",
+        "w": 449,
+        "h": 300,
+        "page": 21
+      },
+      {
+        "file": "assets/erumag/microfoundations-nobel-2026-f3.png",
+        "caption": "From mechanical black-box dials to open mechanisms (Johan",
+        "w": 494,
+        "h": 299,
+        "page": 21
+      },
+      {
+        "file": "assets/erumag/microfoundations-nobel-2026-f4.png",
+        "caption": "Forward-looking consumption decisions under uncertainty (Johan",
+        "w": 463,
+        "h": 272,
+        "page": 22
+      },
+      {
+        "file": "assets/erumag/microfoundations-nobel-2026-f5.png",
+        "caption": "Euler optimality condition for household consumption.",
+        "w": 560,
+        "h": 146,
+        "page": 22
+      },
+      {
+        "file": "assets/erumag/microfoundations-nobel-2026-f6.png",
+        "caption": "Here, Woodford revived Knut Wicksell’s concept of the natural rate of interest (rₜⁿ), the equilibrium rate that would exist if all prices were flexible and policy not stimulated (Wicksell, 1898; Woodf",
+        "w": 519,
+        "h": 100,
+        "page": 23
+      },
+      {
+        "file": "assets/erumag/microfoundations-nobel-2026-f7.png",
+        "caption": "Here, current inflation (πₜ) is governed by expected future inflation (Eₜ πₜ₊₁) and demand pressure (ỹₜ) with the slope (κ) indexing structural price stickiness and market frictions (Calvo, 1983; Woo",
+        "w": 524,
+        "h": 113,
+        "page": 23
+      },
+      {
+        "file": "assets/erumag/microfoundations-nobel-2026-f8.png",
+        "caption": "Balancing aggregate demand and natural output (Johan Jarnestad /",
+        "w": 700,
+        "h": 398,
+        "page": 24
+      },
+      {
+        "file": "assets/erumag/microfoundations-nobel-2026-f9.png",
+        "caption": "To anchor expectations and eliminate uncertainty, the central bank must implement the Taylor rule (ϕ > 1 on inflation); that is, it must raise nominal interest rates by more than a one-to-one ratio in",
+        "w": 596,
+        "h": 116,
+        "page": 24
+      }
+    ]
+  },
+  {
+    "issue": 6,
+    "issue_title": "The Architecture of Sovereignty",
+    "issue_subtitle": "Issue 6 - Latest",
+    "issue_year": "2026",
+    "issue_date": "2026-12-06",
+    "issue_cover": "covers/erumag-6-cover.jpg",
+    "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+    "slug": "taylor-rule-fed",
+    "filename": "article-taylor-rule-fed.html",
+    "title": "Is This Time Different? The Taylor Rule and the Fed's Two Great Deviations",
+    "kind": "article",
+    "pages": [
+      26,
+      28
+    ],
+    "wordcount": 1642,
+    "textfile": "data/erumag/taylor-rule-fed.txt",
+    "figures": [
+      {
+        "file": "assets/erumag/taylor-rule-fed-f1.png",
+        "caption": "ERUMAG 25",
+        "w": 548,
+        "h": 118,
+        "page": 26
+      }
+    ]
+  },
+  {
+    "issue": 6,
+    "issue_title": "The Architecture of Sovereignty",
+    "issue_subtitle": "Issue 6 - Latest",
+    "issue_year": "2026",
+    "issue_date": "2026-12-06",
+    "issue_cover": "covers/erumag-6-cover.jpg",
+    "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+    "slug": "macroeconomic-reality-eyt",
+    "filename": "article-macroeconomic-reality-eyt.html",
+    "title": "Short-Term Decision, Long-Term Crisis: The Macroeconomic Reality of EYT",
+    "kind": "article",
+    "pages": [
+      29,
+      32
+    ],
+    "wordcount": 1989,
+    "textfile": "data/erumag/macroeconomic-reality-eyt.txt",
+    "figures": [
+      {
+        "file": "assets/erumag/macroeconomic-reality-eyt-f1.png",
+        "caption": "Figure 1. SGK Monthly Bulletin insured statistics (December",
+        "w": 510,
+        "h": 502,
+        "page": 30
+      }
+    ]
+  },
+  {
+    "issue": 6,
+    "issue_title": "The Architecture of Sovereignty",
+    "issue_subtitle": "Issue 6 - Latest",
+    "issue_year": "2026",
+    "issue_date": "2026-12-06",
+    "issue_cover": "covers/erumag-6-cover.jpg",
+    "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+    "slug": "cost-of-living-iran",
+    "filename": "article-cost-of-living-iran.html",
+    "title": "Beyond the Inflation Rate: The Rising Cost of Living in Iran",
+    "kind": "article",
+    "pages": [
+      33,
+      35
+    ],
+    "wordcount": 1186,
+    "textfile": "data/erumag/cost-of-living-iran.txt",
+    "figures": [
+      {
+        "file": "assets/erumag/cost-of-living-iran-f1.png",
+        "caption": "Figure 1. Iran Urban CPI by major category (1404–1405, Base 1400 = 100). Source: Statistical Center of Iran (2025).",
+        "w": 1032,
+        "h": 528,
+        "page": 34
+      }
+    ]
+  },
+  {
+    "issue": 6,
+    "issue_title": "The Architecture of Sovereignty",
+    "issue_subtitle": "Issue 6 - Latest",
+    "issue_year": "2026",
+    "issue_date": "2026-12-06",
+    "issue_cover": "covers/erumag-6-cover.jpg",
+    "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+    "slug": "women-equality-economics",
+    "filename": "article-women-equality-economics.html",
+    "title": "Women and Equality in Economics: Representation, Opportunities & Barriers",
+    "kind": "article",
+    "pages": [
+      36,
+      37
+    ],
+    "wordcount": 678,
+    "textfile": "data/erumag/women-equality-economics.txt",
+    "figures": [
+      {
+        "file": "assets/erumag/women-equality-economics-f1.jpeg",
+        "caption": "Intersectional Lenses & Care Barriers (Assoc. Prof. Dr. Selin Akyüz)",
+        "w": 960,
+        "h": 540,
+        "page": 36
       }
     ]
   }

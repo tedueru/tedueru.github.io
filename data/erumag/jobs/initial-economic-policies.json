@@ -1,0 +1,56 @@
+{
+ "issue": 6,
+ "issue_title": "The Architecture of Sovereignty",
+ "issue_subtitle": "Issue 6 - Latest",
+ "issue_year": "2026",
+ "issue_date": "2026-12-06",
+ "issue_cover": "covers/erumag-6-cover.jpg",
+ "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+ "slug": "initial-economic-policies",
+ "filename": "article-initial-economic-policies.html",
+ "title": "Initial Economic Policies of Newly Founded and Reconstituted States",
+ "kind": "article",
+ "pages": [
+  15,
+  19
+ ],
+ "wordcount": 1761,
+ "textfile": "data/erumag/initial-economic-policies.txt",
+ "figures": [
+  {
+   "file": "assets/erumag/initial-economic-policies-f1.png",
+   "caption": "FIGURE 1 State-led industrialization becomes more visible after 1930. Source: DPT / State Institute of Statistics historical GNP series (DPT, 2002).",
+   "w": 942,
+   "h": 281,
+   "page": 15
+  },
+  {
+   "file": "assets/erumag/initial-economic-policies-f2.png",
+   "caption": "FIGURE 2 Rapid institutional integration also entailed labor market adjustment. Source: German Federal Statistical Office, GENESIS 13211-0001 (Destatis, n.d.). Historical dependent-labor-force denomin",
+   "w": 937,
+   "h": 279,
+   "page": 16
+  },
+  {
+   "file": "assets/erumag/initial-economic-policies-f3.png",
+   "caption": "FIGURE 3 Post-socialist successor states experienced very different output collapses. Source: Fischer and Sahay, IMF WP/00/30, Table 1 (Fischer & Sahay, 2000). Bosnia is omitted because the war makes ",
+   "w": 883,
+   "h": 353,
+   "page": 17
+  },
+  {
+   "file": "assets/erumag/initial-economic-policies-f4.png",
+   "caption": "FIGURE 4 Inflation stabilization proceeded at different speeds. Source: World Bank, World Development Report 1996, Table A.3 (World Bank, 1996). Historical annual averages, not year-end",
+   "w": 923,
+   "h": 295,
+   "page": 18
+  },
+  {
+   "file": "assets/erumag/initial-economic-policies-f5.png",
+   "caption": "FIGURE 5 Physical rebuilding needs substantially exceed one year of output. Source: World Bank, 2025 estimates (World Bank, 2025). Annual GDP is a flow; reconstruction need is an estimated stock of co",
+   "w": 890,
+   "h": 259,
+   "page": 19
+  }
+ ]
+}

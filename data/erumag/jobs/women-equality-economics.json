@@ -1,0 +1,28 @@
+{
+ "issue": 6,
+ "issue_title": "The Architecture of Sovereignty",
+ "issue_subtitle": "Issue 6 - Latest",
+ "issue_year": "2026",
+ "issue_date": "2026-12-06",
+ "issue_cover": "covers/erumag-6-cover.jpg",
+ "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+ "slug": "women-equality-economics",
+ "filename": "article-women-equality-economics.html",
+ "title": "Women and Equality in Economics: Representation, Opportunities & Barriers",
+ "kind": "article",
+ "pages": [
+  36,
+  37
+ ],
+ "wordcount": 678,
+ "textfile": "data/erumag/women-equality-economics.txt",
+ "figures": [
+  {
+   "file": "assets/erumag/women-equality-economics-f1.jpeg",
+   "caption": "Intersectional Lenses & Care Barriers (Assoc. Prof. Dr. Selin Akyüz)",
+   "w": 960,
+   "h": 540,
+   "page": 36
+  }
+ ]
+}

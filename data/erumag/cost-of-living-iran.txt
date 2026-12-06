@@ -1,0 +1,55 @@
+Beyond the Inflation Rate: The Rising Cost of Living in Iran
+
+Mohammad MARANDIKANSHAN Economics 3  Year Student rd
+
+What happens when, in just one month, you can no longer afford the food you used to feed your child? For many households, a regular decline in purchasing power can make buying everyday necessities into financial challenges. Iran has experienced persistent economic pressure over many years, including international sanctions and military conflicts.
+
+These developments are relevant to understand Iran’s economic conditions because they can affect international trade, production costs, exchange rates, and availability of many essential goods. When these pressures increase with higher pace than the increase in the income of households, the purchasing power of citizens is declining, and so is the welfare of them. This research examines the relationship between the military conflict in 2026 and the purchasing power of the people before and after the war.
+
+Following the 1979 Iranian Revolution, the United States imposed sanctions on Iran, initially restricting certain economic transactions and freezing Iranian assets held in the United States (Al Jazeera, 2012). Since then, many rounds of sanctions have been introduced, specifically related to Iran’s nuclear program, further restricting its economic relations (Atlantic Council, 2018). Additionally, these pressures and military conflicts created more uncertainty. On 13 June 2025, Israel launched attacks against Iranian military and nuclear facilities, triggering a 12-day conflict between the countries (Al Jazeera, 2025). Subsequent US and Israeli military operations in 2026 introduced further geopolitical uncertainty and potential economic disruption.
+
+Prior to the war, Iran’s economic situation lacked stability; prices were high, and minimum wage adjustments failed to keep pace with cost increases. By December 2025, Iran’s Consumer Price Index (CPI) reached 462.4 (relative to a 2021 base of 100), while the minimum wage rose from 2,655,495 IRR in 2021 to 10,399,000 IRR in 2025 (Statistical Center of Iran, 2025). These figures indicate that real minimum wages and consequently the purchasing power of low-income citizens declined by 15.31% over this period. We should also note that about 30 to 40% employees receive a minimum wage (Malekpour, 2020).
+
+ERUMAG 32
+
+Another factor that made the prices skyrocket was the depreciation of the Iranian Rial. Between the years 2021 and 2025 the exchange rate against the US dollar increased nearly five times, rising from 270,000 IRR to more than 1,400,000 per dollar (Tehran Gold and Jewel Union [TGJU], 2025). Consequently, even though nominal wages went up, a workers monthly minimum wage actually shrank in dollar terms, dropping from 98$ to about 72$. Since Iran import many key resources and basic goods, the price changes were easily tangible in the local markets. To make matters worse, wage changes in Iran happen annually, however prices increased monthly.
+
+This left the households to struggle even more throughout the months.
+
+Furthermore, the situation even more concerning following the military conflict in 2026. Iran was already struggling with high inflation and a depreciating currency before the war, and the conflict introduced further uncertainty among citizens. Such conflicts can affect the economy in different ways such as, disrupting the production, increasing transportation costs, and make it even more difficult to have trade.
+
+Figure 1. Iran Urban CPI by major category (1404–1405, Base 1400 = 100). Source: Statistical Center of Iran (2025).
+
+These problems can pressure the prices even more, especially when they affect the essential good that households cannot easily avoid purchasing.
+
+The effect of these economic pressures can be seen in the changes in Iran’s consumer price index (CPI). As shown in Figure 1, the overall CPI for urban households increased from 505.25 in Bahman 1404 (January-February 2026) to 712.27 in Sharivar 1405 (August-September 2026). This indicates an increase of approximately 40.97% over eight months. In other words, the general price level represented by the index considerably during this period. The important fact is that the prices were already high and people were not able to buy goods sufficiently. However, it is important to know it was not only the war that made the price levels to increase, as sanctions, currency depreciation and other existing economic problems may have also contributed to inflation.
+
+ERUMAG 33
+
+Nevertheless, the overall CPI does not show how much the prices of individual goods have changed. According to the Associated Press (2026), rice prices were approximately 60% higher than before the war, while beef prices had increased by around 150%. These figures show that some products experienced a higher price increase than the overall CPI might suggest. For example, if the prices of rice increased by 60% while a household income did change, the household would be able to buy about 37.5% less rice with the same amount of money. This situation can become extremely difficult for low-income households, as food is an essential good that they cannot easily remove from their budget.
+
+Furthermore, Reuters reported that annual food inflation reached 128% in July 2026. Although this figure compares prices with the same month in the previous year rather than measuring the change before the war, it illustrates the severity of the inflationary pressure during this period. These developments suggest that Iranian households continued to experience financial difficulties, even after the minimum wage increase.
+
+Taken together, these findings show that the economic situation after the conflict remained challenging for Iranian households. Although the minimum wage increased, it was not sufficient for the changes of certain essential goods, also it was not able to confiscate the value loss of Iranian Rial. As a result, the increase in nominal income did not necessarily translate into an improvement in people’s living standards. However, the extent of this impact is highly dependent on the households’ income, consumption patterns, and access to essential goods. Personally, I believe that people have lost more and the poverty rates have increased. Additionally, according to the people I know the motivation of people have become less and they do not believe situations will improve.
+
+Another important factor to consider is whether the increase in wages was sufficient to compensate for rising prices. According to Reuters (2026), Iran’s minimum wage increased by about 60% in March 2026. However, the dollar value of minimum wage subsequently declined from approximately $105 in late march to $86 in August, showing a decrease of around 18.1%. This suggests that the increase in nominal wages did not prevent the value of workers’ earnings from declining in dollar terms as the rial depreciate.
+
+References
+
+Al Jazeera. (2012, January 5). Iran blasts West’s embargo as ‘economic war’. https://www.aljazeera.com/economy/2012/1/5/iran-blasts-westsembargo-as-economic-war
+
+Al Jazeera. (2025, June 13). Israel launches ‘major strike’ on Iran. https://www.aljazeera.com/video/newsfeed/2025/6/13/israel-launchesmajor-strike-on-iran
+
+Associated Press. (2026, February 25). Soaring cost of food and other staples squeezes Iranians as threat of US attack looms. https://apnews.com/article/73b0278a0307030588cac9f47b3443e0
+
+Atlantic Council. (2018). How Iran will cope with US sanctions. https://www.atlanticcouncil.org/event/how-iran-will-cope-with-us-sanctions/
+
+Malekpour K. (2020). Estimation of the Number of Workers Subject to the Labour Law.( ﻫﺎ ﺑﺮرﺳﯽ ی ﻣﺠﻠﻪ 31)1, 151-174.
+
+Reuters. (2026, August 17). Battered by war, Iran’s rulers wary of more economic pain and unrest if US tightens pressure. Internazionale. https://www.internazionale.it/ultime-notizie-reuters/2026/08/17/battered-by-war-iran-s-rulers-wary-of-more-economic-pain-and-unrest-if-ustightens-pressure
+
+Statistical Center of Iran. (2025). Price dashboard. Amar.org.ir. https://www.amar.org.ir/price-dashboard
+
+Tehran Gold and Jewel Union [TGJU]. (2025). US dollar price performance profile. https://www.tgju.org/profile/price_dollar_rl/performance
+
+ERUMAG 34

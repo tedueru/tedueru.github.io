@@ -38,7 +38,7 @@ def card(slug):
     )
 
 
-HOME = ["ai-labor-market", "big-tech-economy", "cilasun", "gitmez"]
+HOME = ["two-armies-republic", "initial-economic-policies", "microfoundations-nobel-2026", "taylor-rule-fed"]
 BLOG = ["ai-money-machine", "cilasun", "acemoglu-nobel", "three-kids", "consumerism", "eu-common-currency"]
 
 home_section = f"""    <section class="section" id="latest-erumag">
@@ -55,7 +55,7 @@ home_section = f"""    <section class="section" id="latest-erumag">
             </div>
 
             <div style="margin-top:2.5rem;text-align:center;display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-                <a href="erumag-5.html" class="btn btn-primary">Read Issue 5</a>
+                <a href="erumag-6.html" class="btn btn-primary">Read Issue 6</a>
                 <a href="erumag.html" class="btn btn-ghost">Browse all issues</a>
             </div>
         </div>
@@ -77,7 +77,7 @@ blog_section = f"""    <section class="section bg-alt" id="from-erumag">
             </div>
 
             <div style="margin-top:2.5rem;text-align:center;">
-                <a href="erumag.html" class="btn btn-primary">Browse all 5 issues</a>
+                <a href="erumag.html" class="btn btn-primary">Browse all 6 issues</a>
             </div>
         </div>
     </section>

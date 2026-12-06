@@ -1,0 +1,42 @@
+{
+ "issue": 6,
+ "issue_title": "The Architecture of Sovereignty",
+ "issue_subtitle": "Issue 6 - Latest",
+ "issue_year": "2026",
+ "issue_date": "2026-12-06",
+ "issue_cover": "covers/erumag-6-cover.jpg",
+ "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+ "slug": "two-armies-republic",
+ "filename": "article-two-armies-republic.html",
+ "title": "The Two Armies of the Republic",
+ "kind": "article",
+ "pages": [
+  7,
+  10
+ ],
+ "wordcount": 1538,
+ "textfile": "data/erumag/two-armies-republic.txt",
+ "figures": [
+  {
+   "file": "assets/erumag/two-armies-republic-f1.png",
+   "caption": "Atatürk inspecting Turkish troops during the independence period.",
+   "w": 480,
+   "h": 270,
+   "page": 7
+  },
+  {
+   "file": "assets/erumag/two-armies-republic-f2.png",
+   "caption": "Bayraktar TB2 unmanned combat aerial vehicle.",
+   "w": 432,
+   "h": 243,
+   "page": 8
+  },
+  {
+   "file": "assets/erumag/two-armies-republic-f3.png",
+   "caption": "Mustafa Kemal Atatürk addressing the public",
+   "w": 408,
+   "h": 308,
+   "page": 9
+  }
+ ]
+}

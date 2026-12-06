@@ -1,0 +1,28 @@
+{
+ "issue": 6,
+ "issue_title": "The Architecture of Sovereignty",
+ "issue_subtitle": "Issue 6 - Latest",
+ "issue_year": "2026",
+ "issue_date": "2026-12-06",
+ "issue_cover": "covers/erumag-6-cover.jpg",
+ "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+ "slug": "cost-of-living-iran",
+ "filename": "article-cost-of-living-iran.html",
+ "title": "Beyond the Inflation Rate: The Rising Cost of Living in Iran",
+ "kind": "article",
+ "pages": [
+  33,
+  35
+ ],
+ "wordcount": 1186,
+ "textfile": "data/erumag/cost-of-living-iran.txt",
+ "figures": [
+  {
+   "file": "assets/erumag/cost-of-living-iran-f1.png",
+   "caption": "Figure 1. Iran Urban CPI by major category (1404–1405, Base 1400 = 100). Source: Statistical Center of Iran (2025).",
+   "w": 1032,
+   "h": 528,
+   "page": 34
+  }
+ ]
+}

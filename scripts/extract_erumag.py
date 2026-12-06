@@ -28,8 +28,11 @@ ISSUES = {
         "subtitle": "Issue 4", "year": "2026", "date": "2026-01-14",
         "cover": "covers/erumag-4-cover.jpg", "pdf": "ERUMAG, Issue 4, 2026.pdf"},
     5: {"file": "ERUMAG, Issue 5, 2026.pdf", "title": "AI Agent Economics",
-        "subtitle": "Issue 5 - Latest", "year": "2026", "date": "2026-06-15",
+        "subtitle": "Issue 5", "year": "2026", "date": "2026-06-15",
         "cover": "covers/erumag-5-cover.jpg", "pdf": "ERUMAG, Issue 5, 2026.pdf"},
+    6: {"file": "ERUMAG, Issue 6, December 2026.pdf", "title": "The Architecture of Sovereignty",
+        "subtitle": "Issue 6 - Latest", "year": "2026", "date": "2026-12-06",
+        "cover": "covers/erumag-6-cover.jpg", "pdf": "ERUMAG, Issue 6, December 2026.pdf"},
 }
 
 # (issue, slug, title, kind, start_page, end_page)  pages are 1-based inclusive
@@ -87,6 +90,15 @@ ARTICLES = [
     (5, "cilasun", "AI-Employment Puzzle: An Exclusive Interview with Prof. Dr. Cilasun", "interview", 38, 42),
     (5, "schacht-miracle", "The Greatest Macroeconomic Illusion in History: Hjalmar Schacht's “Miracle”", "article", 43, 45),
     (5, "gitmez", "Political Economy, Institutions and Technology: FieldTalks with Asst. Prof. Arda Gitmez", "interview", 46, 50),
+    # ---- Issue 6 ----
+    (6, "two-armies-republic", "The Two Armies of the Republic", "article", 7, 10),
+    (6, "republican-railways", "Choo Choo, a Republic Is on Its Way!", "article", 11, 14),
+    (6, "initial-economic-policies", "Initial Economic Policies of Newly Founded and Reconstituted States", "article", 15, 19),
+    (6, "microfoundations-nobel-2026", "Microfoundations of Macroeconomic Stabilisation: Understanding the 2026 Economic Sciences Laureates", "article", 20, 25),
+    (6, "taylor-rule-fed", "Is This Time Different? The Taylor Rule and the Fed's Two Great Deviations", "article", 26, 28),
+    (6, "macroeconomic-reality-eyt", "Short-Term Decision, Long-Term Crisis: The Macroeconomic Reality of EYT", "article", 29, 32),
+    (6, "cost-of-living-iran", "Beyond the Inflation Rate: The Rising Cost of Living in Iran", "article", 33, 35),
+    (6, "women-equality-economics", "Women and Equality in Economics: Representation, Opportunities & Barriers", "article", 36, 37),
 ]
 
 NOISE = re.compile(r"^(E\s?R\s?U\s?M\s?A\s?G|ERUMAG|ERUMag|\d{1,3})$", re.I)

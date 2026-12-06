@@ -1,0 +1,28 @@
+{
+ "issue": 6,
+ "issue_title": "The Architecture of Sovereignty",
+ "issue_subtitle": "Issue 6 - Latest",
+ "issue_year": "2026",
+ "issue_date": "2026-12-06",
+ "issue_cover": "covers/erumag-6-cover.jpg",
+ "issue_pdf": "ERUMAG, Issue 6, December 2026.pdf",
+ "slug": "macroeconomic-reality-eyt",
+ "filename": "article-macroeconomic-reality-eyt.html",
+ "title": "Short-Term Decision, Long-Term Crisis: The Macroeconomic Reality of EYT",
+ "kind": "article",
+ "pages": [
+  29,
+  32
+ ],
+ "wordcount": 1989,
+ "textfile": "data/erumag/macroeconomic-reality-eyt.txt",
+ "figures": [
+  {
+   "file": "assets/erumag/macroeconomic-reality-eyt-f1.png",
+   "caption": "Figure 1. SGK Monthly Bulletin insured statistics (December",
+   "w": 510,
+   "h": 502,
+   "page": 30
+  }
+ ]
+}

@@ -16,7 +16,8 @@ ISSUE_META = {
     2: ("Issue 2 · 2025", "Falling fertility, the economics of relationships, boycotts, automation risk and the Turkish stock market — with interviews on populism and market design."),
     3: ("Issue 3 · 2025", "Inflation, uncertainty and the AI boom: from the “AI money machine” to creative destruction and the Ottoman debt spiral, plus an interview with Prof. Dr. Erdem Başçı."),
     4: ("Issue 4 · 2026", "Consumerism and modern behaviour: chocolate and deforestation, corruption and growth, gendered spending and monetary unions, plus an interview with Prof. Dr. Nazire Nergiz Dinçer."),
-    5: ("Issue 5 · 2026 · Latest", "AI agent economics: the labour market, big tech, human capital and Anthropic's workforce data, with interviews featuring Prof. Dr. Cilasun and Asst. Prof. Arda Gitmez."),
+    5: ("Issue 5 · 2026", "AI agent economics: the labour market, big tech, human capital and Anthropic's workforce data, with interviews featuring Prof. Dr. Cilasun and Asst. Prof. Arda Gitmez."),
+    6: ("Issue 6 · December 2026 · Latest", "The Architecture of Sovereignty: from early Republican education and railways to state rebuilding, the 2026 Economics Nobel, the Taylor rule, EYT, Iran's cost of living, and women in economics."),
 }
 
 NAV = """    <nav class="navbar" id="navbar">
@@ -29,6 +30,7 @@ NAV = """    <nav class="navbar" id="navbar">
                 <li><a href="events.html">Events</a></li>
                 <li><a href="erumag.html">ERUMAG</a></li>
                 <li><a href="blog.html">Blog</a></li>
+                <li><a href="research-groups.html">Research Groups</a></li>
                 <li><a href="greentalks.html">GreenTalks</a></li>
                 <li><a href="fieldtalks.html">FieldTalks</a></li>
                 <li><a href="team.html">Our Team</a></li>
@@ -99,7 +101,7 @@ def build_issue(n):
     n_art = len(arts)
 
     prev_btn = f'<a href="erumag-{n-1}.html" class="btn btn-ghost">← Issue {n-1}</a>' if n > 1 else '<a href="erumag.html" class="btn btn-ghost">← Archive</a>'
-    next_btn = f'<a href="erumag-{n+1}.html" class="btn btn-ghost">Issue {n+1} →</a>' if n < 5 else '<a href="erumag.html" class="btn btn-ghost">All issues →</a>'
+    next_btn = f'<a href="erumag-{n+1}.html" class="btn btn-ghost">Issue {n+1} →</a>' if n < 6 else '<a href="erumag.html" class="btn btn-ghost">All issues →</a>'
 
     desc = f"Read every article from ERUMAG Issue {n} — {title} ({year}): {n_art} student-written pieces with AI summaries and charts."
     doc = f"""<!DOCTYPE html>
@@ -206,24 +208,26 @@ def build_issue(n):
 
 def build_sitemap():
     pages = ["index.html", "about.html", "events.html", "erumag.html", "blog.html",
-             "greentalks.html", "fieldtalks.html", "team.html", "contact.html"]
-    pages += [f"erumag-{n}.html" for n in range(1, 6)]
+             "research-groups.html", "greentalks.html", "fieldtalks.html", "team.html", "contact.html"]
+    pages += [f"erumag-{n}.html" for n in range(1, 7)]
     # existing standalone blog articles + all magazine articles
-    extra_articles = ["article-openai.html", "article-serbest.html", "article-syria.html"]
+    extra_articles = ["article-openai.html", "article-serbest.html", "article-syria.html",
+                      "article-the-new-democracy.html", "article-three-year-roadmap.html", "article-hormuz-shock.html"]
     mag_articles = [f"article-{a['slug']}.html" for a in manifest]
     pages += mag_articles + extra_articles
-    today = "2026-06-15"
+    today = "2026-12-06"
     items = []
     for p in pages:
-        items.append(f"    <url>\n        <loc>https://tedueru.github.io/{urllib.parse.quote(p)}</loc>\n        <lastmod>{today}</lastmod>\n    </url>")
+        if os.path.exists(os.path.join(BASE, p)):
+            items.append(f"    <url>\n        <loc>https://tedueru.github.io/{urllib.parse.quote(p)}</loc>\n        <lastmod>{today}</lastmod>\n    </url>")
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(items) + "\n</urlset>\n"
     with open(os.path.join(BASE, "sitemap.xml"), "w", encoding="utf-8") as fh:
         fh.write(xml)
-    return len(pages)
+    return len(items)
 
 
 if __name__ == "__main__":
-    for n in range(1, 6):
+    for n in range(1, 7):
         c = build_issue(n)
         print(f"erumag-{n}.html  ->  {c} article cards")
     total = build_sitemap()

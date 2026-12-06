@@ -1,0 +1,157 @@
+NOBEL PRIZE IN ECONOMIC SCIENCES 2026
+
+Microfoundations of Macroeconomic Stabilisation: Understanding the 2026
+
+Economic Sciences Laureates
+
+Ezgi Eylem ERDOĞAN Economics 4th Year Student
+
+Imagine studying through the night, walking into your class to sit for an exam, only to discover that your professor was awarded the Nobel Prize just a few hours earlier. Suddenly, the Nobel laureate is grading your answers. On the morning of October 12, 2026, students at Columbia University lived through precisely this academic moment as Michael Woodford walked into class. It is a brief, perfect reminder of what academia can be.
+
+Later that morning, the Royal Swedish Academy of Sciences officially announced that Michael Woodford of Columbia University and Robert E. Hall of Stanford University had been awarded the 2026 Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel “for microeconomic foundations of macroeconomic stabilisation”.
+
+For decades, old-school macroeconomic models treated households and businesses as passive instruments, as if fiscal and monetary tools could manipulate aggregate demand without altering human expectations (Lucas, 1976; Woodford, 2003). Directly challenging this view, Hall and Woodford demonstrated that economic crises cannot be understood by ignoring individual foresight but must instead be analyzed through the forward-looking choices of millions of ordinary people (Hall, 1978; Woodford, 2003). In doing so, they provided macroeconomics with the solid microeconomic foundation it desperately needed (Hall & Mishkin, 1982; Woodford, 2003). This study investigates how their insights replaced the static frameworks of the past to establish the modern policy architecture that central banks must rely on today (Woodford, 2003).
+
+ERUMAG 19
+
+When the Machine Broke Down: The Crisis of Traditional Macroeconomics
+
+To understand why Hall and Woodford’s revolution was so urgently needed, one must return to the crisis that birthed modern stabilization policy: the Great Depression of the 1930s (Almunia et al., 2010; Keynes, 1936). Until that collapse, that time’s valid understanding held that unregulated market economies were inherently self-correcting mechanisms that would naturally restore full employment. However, the sudden implosion of production and mass unemployment shattered that faith. In these Depression years, John Maynard Keynes (1936) delivered a brand-new diagnosis: recessions were not failures of productive capability, but a sudden collapse in aggregate demand; factories and workers remained idle and available, but there was a fundamental shortage in aggregate demand.
+
+Robert E. Hall & Michael Woodford (Johan Jarnestad / RSAS)
+
+Driven by volatile consumer power and the unpredictable behaviour of investors, private spending could collapse without warning (Keynes, 1936). Crucially, because wages and prices were fixed and costly to adjust, markets could not automatically clear the surplus; laid-off workers sliced their spending further, trapping economies in a downward trend. Keynes’s remedy was powerful: governments had to step in and push the demand back to life (Keynes, 1936).
+
+In the optimistic decades following the World War II, this intuition was transformed into a standardized policy manual. Economists like John Hicks (1937) systematized Keynes’s reasoning into linear equations, creating the familiar IS-LM and AS-AD frameworks that soon dominated central banks and treasuries worldwide.
+
+In doing so, macroeconomic tools took on the aura of mechanical engineering. Whenever economic activity slowed down, policymakers had predictable solutions: cutting interest rates, allocating transfers, or running budget deficits to boost spending. Conversely, if the economy showed signs of overheating, they gently applied the brakes to maintain price stability (Hicks, 1937).
+
+Underlying all this consensus was the traditional Phillips curve (Phillips, 1958), which is the idea that policymakers have a permanent and reliable range of options through which lower unemployment can always be achieved at the cost of slightly higher inflation. For nearly thirty years, this mechanism appeared to be working.
+
+The traditional Phillips Curve tradeoff.
+
+However, this mechanical illusion was shattered during the oil shocks of the 1970s. Western economies were caught off guard by stagflation rather than reaching a compromise, a trap in which rapidly rising inflation and deep unemployment emerged at exactly the same time (Blanchard & Galí, 2007; Royal Swedish Academy of Sciences, 2026). When central bankers tried to stimulate employment by pumping more money into the market, the old formulas failed; inflation became uncontrollable and sped up, and the measures were implemented at the wrong time. In 1976, Robert Lucas Jr. revealed the critical flaw in the postwar consensus in a paper that would later be known as the “Lucas Critique.” Lucas demonstrated that, because economic actors behave with forward-looking behaviour, historical statistical correlations vanish the moment policy changes. In reality, households and firms do not behave like passive machines; instead, they anticipate the government’s moves and actively revise their own plans (Lucas, 1976).
+
+ERUMAG 20
+
+From mechanical black-box dials to open mechanisms (Johan
+
+Jarnestad / RSAS).
+
+In response, macroeconomists in the 1980s pursued a fresh start by developing Real Business Cycle (RBC) models in optimizing individual behavior. Yet, by leaning to the opposite extreme, RBC theory assumed perfectly competitive markets and completely flexible prices that cleared instantly. Within that pure-magical world, downturns were viewed merely as optimal, harmless adjustments to technology shocks, leaving virtually no role for central bank intervention or countercyclical stimulus (Kydland & Prescott, 1982).
+
+Macroeconomics thus, found itself trapped in an intellectual deadlock: old Keynesian models had practical stabilization tools but lacked useful microfoundations, while RBC models had strict microfoundations but denied the very purpose of stabilization policy. Resolving this jam required an entirely new foundation that begins with how ordinary households actually formulate expectations and make spending decisions over time.
+
+Expectations Governed by the Future: Robert E. Hall and the Consumption Revolution
+
+If macroeconomic stabilization has a gravity center, it is private consumption. Accounting for the largest share of aggregate demand across modern economies, household spending determines whether factories run overtime or fall into quiet stagnation. Yet, for decades, traditional models treated consumers as creatures of pure consumption habit.
+
+From a practical standpoint, this meant that future changes in consumer spending were essentially unpredictable. An individual does not wait for an extra payment to be deposited into their bank account to raise their standard of living; as soon as a promotion is confirmed, expectations change and spending shifts immediately. Conversely, when surprising news emerges, such as an unexpected layoff or a sudden windfall, spending remains remarkably stable (Hall, 1978).
+
+Under the standard Keynesian model, spending was viewed as a direct function of disposable income: (C = a + bYd), hand someone a dollar today, and they would immediately spend sixty or seventy cents of it - marginal Propensity to Consume - MPC (Keynes, 1936).
+
+In 1978, Robert E. Hall published a paper that challenged this stationary assumption. Only building on the permanent income hypothesis led by Milton Friedman (1957) and Franco Modigliani (Modigliani & Brumberg, 1954), Hall recognized that rational individuals are fundamentally forward-looking planners. People do not string their living standards solely to this week’s paycheck; instead, they balance their consumption to distribute their resources evenly over their entire lifetime. Formulating this mathematically through Euler’s equation, Hall revealed a stunning result: If households include all available information in their ongoing plans, changes in consumption should follow a random walk (Hall, 1978).
+
+With this new approach, Hall’s discovery unsettled traditionalists: It was no longer possible to rely on temporary government incentives or any tax exemptions to mechanically stimulate aggregate demand, because forward-thinking households were saving their temporary windfalls for the future.
+
+ERUMAG 21
+
+Forward-looking consumption decisions under uncertainty (Johan
+
+Jarnestad / RSAS).
+
+Euler optimality condition for household consumption.
+
+However, the reality revealed by statistical analysis rarely aligns with these pure theoretical abstractions. In a 1982 study conducted with Frederic Mishkin, Hall compared his theory with microeconomic panel data obtained from actual American households (Hall & Mishkin, 1982). The empirical results revealed a critical dilemma in society. Approximately 80 per cent of total consumption was indeed driven by forwardthinking individuals who successfully balanced their spending over time. However, the remaining 20 per cent told a very different story: These households, probably struggling with tight liquidity constraints and unable to access bank credit, were living “hand-tomouth” and were consuming their disposable income as soon as they received it (Hall & Mishkin, 1982).
+
+The model was surprisingly simple: just three equations designed to serve as a tool for policymakers (Clarida et al., 1999; Woodford, 2003).
+
+1. The Dynamic IS Curve (Aggregate Demand):
+
+Considering Hall’s view that spending depends on future income expectations and the real interest rate, Woodford derived from the household’s Euler equation, aggregate demand is determined by future expectations and real borrowing conditions (Woodford, 2003):
+
+Here, Woodford revived Knut Wicksell’s concept of the natural rate of interest (rₜⁿ), the equilibrium rate that would exist if all prices were flexible and policy not stimulated (Wicksell, 1898; Woodford, 2003). Thus, central banks could handle the output gap (ỹₜ ≡ yₜ − yₜⁿ) simply by adjusting their policy rate (iₜ) relative to this level. When the central bank pushes the real rate above its natural benchmark (iₜ − Eₜ πₜ₊₁ > rₜⁿ) borrowing becomes restrictive and current spending contracts.
+
+By modelling both the forward-thinking majority and the minority facing credit constraints, Hall provided macroeconomics with its very first experimental microeconomic foundation for aggregate demand. The consumer was no longer a passive element in the IS-LM diagram but an active strategist (Hall, 1978; Woodford, 2003). What remained was to discover how these spending dynamics interacted with the pricing decisions of profit-seeking firms, a challenge that would shape Michael Woodford’s work.
+
+2. The New Keynesian Phillips Curve (Inflation Dynamics):
+
+Michael Woodford and the New Keynesian Synthesis
+
+Drawing on Guillermo Calvo’s (1983) staggered pricing mechanism, Woodford showed that because firms reset prices intermittently, they must be forward-looking: anticipating future marginal costs, competitors’ moves, and expected inflation:
+
+Although Hall had solved the consumption side of the stability puzzle, the other half remained unsolved: How are prices actually determined in real life, and how can a central bank control the entire system with a single tool, such as interest rates? Michael Woodford spent twenty years answering this question. In his 2003 book, Interest and Prices, he presented a comprehensive New Keynesian macro model based entirely on microfoundations; every equation in this model could be explained by the optimization decisions of individual households and firms (Royal Swedish Academy of Sciences, 2026; Woodford, 2003).
+
+Here, current inflation (πₜ) is governed by expected future inflation (Eₜ πₜ₊₁) and demand pressure (ỹₜ) with the slope (κ) indexing structural price stickiness and market frictions (Calvo, 1983; Woodford, 2003).
+
+ERUMAG 22
+
+3. The Systematic Monetary Policy Rule (The Policy Anchor):
+
+Now, the central bank stabilizes the system by directly setting the nominal interest rate, rather than continuing to pursue floating money supply targets that are no longer valid:
+
+To anchor expectations and eliminate uncertainty, the central bank must implement the Taylor rule (ϕ > 1 on inflation); that is, it must raise nominal interest rates by more than a one-to-one ratio in response to increases in inflation. In this way, it should ensure that real borrowing costs rise and demand declines (Taylor, 1993; Woodford, 2001, 2003).
+
+Two practical insights followed. First, because firms and households were forward-looking, central bank credibility and forward guidance became primary policy instruments rather than public-relations afterthoughts; clear communication about future intentions could anchor expectations and reduce inflation with far less pain to employment, even at the zero lower bound (Woodford, 2005).
+
+Balancing aggregate demand and natural output (Johan Jarnestad /
+
+RSAS).
+
+ERUMAG 23
+
+The framework proved remarkably adaptable (Royal Swedish Academy of Sciences, 2026). The Swedish Riksbank (using its openeconomy MAJA model), the European Central Bank, and the U.S. Federal Reserve each developed their own calibrated Dynamic Stochastic General Equilibrium (DSGE) systems, tailored to national conditions but sharing this exact microeconomic DNA (Corbo & Strid, 2020; Royal Swedish Academy of Sciences, 2026; Smets & Wouters, 2007). Recessions and inflation episodes have not disappeared, but they are shorter, less catastrophic, and far more manageable than in the 1930s or the 1970s (Almunia et al., 2010).
+
+Second, the model delivered a clear prescription for supply shocks: when a negative supply shock shrinks natural output, but demand does not fall in proportion, the correct response is to “cool” by raising rates to prevent inflation from becoming entrenched, rather than to stimulate. This was precisely the lesson the 1970s had failed to teach, and the one central bank finally applied during the post-pandemic energy crisis of 2022 (Blanchard & Bernanke, 2024; Royal Swedish Academy of Sciences, 2026).
+
+Conclusion: The Human Foundations of Stability
+
+In honoring Robert E. Hall and Michael Woodford, the 2026 Nobel Prize celebrates a vital truth: an economy is not a mechanical console of devices, but a living network of forward-looking minds. While cyclical shocks and downturns will always occur, policy is no longer inactive; central banks now navigate crises by anchoring the expectations and respecting the lived constraints of real households (Hall & Mishkin, 1982; Woodford, 2003). In fact, this award reminds us of a timeless truth: economic policies whether shaped by historical transformations or unforeseen shocks are never rigid or immutable. Economics is a living science that continuously evolves in cycle with the volatility of the world it seeks to stabilize. As modern economies continue to face rapid transformations, new policies and analytical tools will inevitably be required. In demonstrating that resilience begins with human expectations, Hall and Woodford have left a permanent legacy that shields livelihoods and honors Alfred Nobel’s mandate to serve the greatest benefit of humankind.
+
+References
+
+Almunia, M., Bénétrix, A. S., Eichengreen, B., O’Rourke, K. H., & Rua, G. (2010). From Great Depression to great credit crisis: Similarities, differences and lessons. Economic Policy, 25(62), 219–265. https://doi.org/10.1111/j.1468-0327.2010.00242.x
+
+Kydland, F. E., & Prescott, E. C. (1982). Time to build and aggregate fluctuations. Econometrica, 50(6), 1345–1370. https://doi.org/10.2307/1913386
+
+Lucas, R. E., Jr. (1976). Econometric policy evaluation: A critique. Carnegie-Rochester Conference Series on Public Policy, 1, 19–46. https://doi.org/10.1016/S0167-2231(76)80003-6
+
+Blanchard, O. J., & Bernanke, B. S. (2024). An analysis of pandemicera inflation in 11 economies (NBER Working Paper No. 32532). National Bureau of Economic Research. https://doi.org/10.3386/w32532
+
+Modigliani, F., & Brumberg, R. (1954). Utility analysis and the consumption function: An interpretation of cross-section data. In K. K. Kurihara (Ed.), Post-Keynesian economics (pp. 388–436). Rutgers University Press.
+
+Blanchard, O. J., & Galí, J. (2007). The macroeconomic effects of oil shocks: Why are the 2000s so different from the 1970s? (NBER Working Paper No. 13368). National Bureau of Economic Research. https://doi.org/10.3386/w13368
+
+Phillips, A. W. (1958). The relation between unemployment and the rate of change of money wage rates in the United Kingdom, 1861– 1957. Economica, 25(100), 283–299. https://doi.org/10.2307/2550759
+
+Calvo, G. A. (1983). Staggered prices in a utility-maximizing framework. Journal of Monetary Economics, 12(3), 383–398. https://doi.org/10.1016/0304-3932(83)90060-0
+
+Royal Swedish Academy of Sciences. (2026). Microeconomic foundations of macroeconomic stabilization (Scientific background on the Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2026).
+
+Clarida, R., Galí, J., & Gertler, M. (1999). The science of monetary policy: A New Keynesian perspective. Journal of Economic Literature, 37(4), 1661–1707. https://doi.org/10.1257/jel.37.4.1661
+
+Smets, F., & Wouters, R. (2007). Shocks and frictions in US business cycles: A Bayesian DSGE approach. American Economic Review, 97(3), 586–606. https://doi.org/10.1257/aer.97.3.586
+
+Corbo, V., & Strid, I. (2020). MAJA: A two-region DSGE model for Sweden and its main trading partners (Working Paper Series No. 391). Sveriges Riksbank.
+
+Taylor, J. B. (1993). Discretion versus policy rules in practice. Carnegie-Rochester Conference Series on Public Policy, 39, 195–214. https://doi.org/10.1016/0167-2231(93)90009-L
+
+Friedman, M. (1957). A theory of the consumption function. Princeton University Press.
+
+Wicksell, K. (1898). Geldzins und Güterpreise: Eine Studie über die den Tauschwert des Geldes bestimmenden Ursachen. Gustav Fischer.
+
+Hall, R. E. (1978). Stochastic implications of the life cyclepermanent income hypothesis: Theory and evidence. Journal of Political Economy, 86(6), 971–987. https://doi.org/10.1086/260724
+
+Woodford, M. (2001). The Taylor rule and optimal monetary policy. American Economic Review, 91(2), 232–237. https://doi.org/10.1257/aer.91.2.232
+
+Hall, R. E., & Mishkin, F. S. (1982). The sensitivity of consumption to transitory income: Estimates from panel data on households. Econometrica, 50(2), 461–481. https://doi.org/10.2307/1912638
+
+Woodford, M. (2003). Interest and prices: Foundations of a theory of monetary policy. Princeton University Press.
+
+Hicks, J. R. (1937). Mr. Keynes and the “Classics”; A suggested interpretation. Econometrica, 5(2), 147–159. https://doi.org/10.2307/1907242
+
+Woodford, M. (2005). Central bank communication and policy effectiveness. In The Greenspan era: Lessons for the future (pp. 399–474). Federal Reserve Bank of Kansas City.
+
+Keynes, J. M. (1936). The general theory of employment, interest and money. Macmillan.
+
+ERUMAG 24
