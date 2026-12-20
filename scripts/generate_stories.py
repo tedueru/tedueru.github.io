@@ -42,6 +42,17 @@ stories = [
         "quote": "An economy's resilience depends less on how many sources of income it has than on whether those sources can all be hit at once from a single point.",
         "author": "Berra Berin Kökkurtöz",
         "group_tag": "Middle East Economies · 2026 IMF REO"
+    },
+    {
+        "id": "story-past-future-econ-101",
+        "group_name": "Data and Academic Studies",
+        "title": "The Past and Future<br>of Econ 101",
+        "subtitle": "A Review of Mankiw",
+        "excerpt_normal": "Six years after Mankiw's 2020 essay, digital textbooks and generative AI have become part of everyday student life. ",
+        "excerpt_italic": "Even as AI makes answers easier to find, the need to question them—and the core questions of economics—endure.",
+        "quote": "A machine can explain to us the causes of inflation or how a tariff will affect prices. But weighing who will win and who will lose, which tradeoff is acceptable, and what we should prefer over what requires not&nbsp;knowledge,&nbsp;but&nbsp;judgment.",
+        "author": "Berra Berin Kökkurtöz",
+        "group_tag": "Data and Academic Studies · Review Essay"
     }
 ]
 
@@ -371,13 +382,23 @@ def build_story_html(data):
 os.makedirs('stories', exist_ok=True)
 os.makedirs('assets/stories', exist_ok=True)
 
-brain_dir = r'C:\Users\akgul\.gemini\antigravity\brain\538bbc41-cbe5-4030-9a98-a786f14a6efa'
+only_ids = set(os.environ.get("STORY_IDS", "").split(",")) - {""}
+brain_dir = os.environ.get(
+    "STORY_BRAIN_DIR",
+    r'C:\Users\akgul\.gemini\antigravity\brain\16c891e5-5a20-463b-ba54-343bededdf76'
+)
 
 with sync_playwright() as p:
-    browser = p.chromium.launch()
+    launch_kwargs = {}
+    exe = os.environ.get("PLAYWRIGHT_EXECUTABLE_PATH")
+    if exe:
+        launch_kwargs["executable_path"] = exe
+    browser = p.chromium.launch(**launch_kwargs)
     page = browser.new_page(viewport={"width": 1080, "height": 1920}, device_scale_factor=1)
 
     for s in stories:
+        if only_ids and s['id'] not in only_ids:
+            continue
         html = build_story_html(s)
         html_file = f"stories/{s['id']}.html"
         with open(html_file, "w", encoding="utf-8") as f:
@@ -392,9 +413,10 @@ with sync_playwright() as p:
         print(f"Generated {png_file}")
 
         # Also copy png to brain directory
-        brain_png = os.path.join(brain_dir, f"{s['id']}.png")
-        with open(png_file, 'rb') as src, open(brain_png, 'wb') as dst:
-            dst.write(src.read())
+        if os.path.isdir(brain_dir):
+            brain_png = os.path.join(brain_dir, f"{s['id']}.png")
+            with open(png_file, 'rb') as src, open(brain_png, 'wb') as dst:
+                dst.write(src.read())
 
     browser.close()
 
